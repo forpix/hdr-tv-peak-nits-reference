@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-05",
+  "source_tool": "https://hdrcalibrator.com/ps5-hdr-calibration-calculator",
+  "notes": [
+    "Sony PS5 / PS5 Pro Adjust HDR Screens 1 & 2 follow a non-linear ST.2084 PQ scale from 0 (absolute minimum) to 31 clicks.",
+    "Always count clicks upward from absolute minimum (0), not from the default midpoint.",
+    "Screen 3 (black floor) should be set to 0 clicks (0.000 nits) on OLED / QD-OLED displays."
+  ],
+  "scale": [
+    {
+      "clicks_from_min": 0,
+      "approx_nits": 108
+    },
+    {
+      "clicks_from_min": 1,
+      "approx_nits": 126
+    },
+    {
+      "clicks_from_min": 2,
+      "approx_nits": 146
+    },
+    {
+      "clicks_from_min": 3,
+      "approx_nits": 170
+    },
+    {
+      "clicks_from_min": 4,
+      "approx_nits": 198
+    },
+    {
+      "clicks_from_min": 5,
+      "approx_nits": 225
+    },
+    {
+      "clicks_from_min": 6,
+      "approx_nits": 261
+    },
+    {
+      "clicks_from_min": 7,
+      "approx_nits": 308
+    },
+    {
+      "clicks_from_min": 8,
+      "approx_nits": 357
+    },
+    {
+      "clicks_from_min": 9,
+      "approx_nits": 406
+    },
+    {
+      "clicks_from_min": 10,
+      "approx_nits": 478
+    },
+    {
+      "clicks_from_min": 11,
+      "approx_nits": 552
+    },
+    {
+      "clicks_from_min": 12,
+      "approx_nits": 638
+    },
+    {
+      "clicks_from_min": 13,
+      "approx_nits": 737
+    },
+    {
+      "clicks_from_min": 14,
+      "approx_nits": 850
+    },
+    {
+      "clicks_from_min": 15,
+      "approx_nits": 982
+    },
+    {
+      "clicks_from_min": 16,
+      "approx_nits": 1133
+    },
+    {
+      "clicks_from_min": 17,
+      "approx_nits": 1308
+    },
+    {
+      "clicks_from_min": 18,
+      "approx_nits": 1509
+    },
+    {
+      "clicks_from_min": 19,
+      "approx_nits": 1742
+    },
+    {
+      "clicks_from_min": 20,
+      "approx_nits": 2010
+    },
+    {
+      "clicks_from_min": 21,
+      "approx_nits": 2321
+    },
+    {
+      "clicks_from_min": 22,
+      "approx_nits": 2680
+    },
+    {
+      "clicks_from_min": 23,
+      "approx_nits": 3096
+    },
+    {
+      "clicks_from_min": 24,
+      "approx_nits": 3578
+    },
+    {
+      "clicks_from_min": 25,
+      "approx_nits": 4136
+    },
+    {
+      "clicks_from_min": 26,
+      "approx_nits": 4784
+    },
+    {
+      "clicks_from_min": 27,
+      "approx_nits": 5436
+    },
+    {
+      "clicks_from_min": 28,
+      "approx_nits": 6411
+    },
+    {
+      "clicks_from_min": 29,
+      "approx_nits": 7430
+    },
+    {
+      "clicks_from_min": 30,
+      "approx_nits": 8616
+    },
+    {
+      "clicks_from_min": 31,
+      "approx_nits": 10000
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+id,name,brand,panel_type,peak_nits_10pct_window,ps5_clicks_hgig,ps5_pq_nits_at_click,hgig_menu_path
+lg-g5,LG G5 OLED (2025),LG,oled,2250,21,2321,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-g4,LG G4 OLED (2024),LG,oled,1410,18,1509,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-g3,LG G3 OLED (2023),LG,oled,1360,17,1308,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-g2,LG G2 OLED (2022),LG,oled,960,15,982,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-c5,LG C5 OLED (2025),LG,oled,1180,16,1133,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-c4,"LG C4 OLED (55-83"")",LG,oled,1050,15,982,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-c4-42,"LG C4 OLED (42""/48"")",LG,oled,820,14,850,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-c3,LG C3 OLED (2023),LG,oled,825,14,850,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-c2,LG C2 OLED (2022),LG,oled,800,14,850,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-c1,LG C1 OLED (2021),LG,oled,750,13,737,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-cx,LG CX OLED (2020),LG,oled,730,13,737,Picture > Dynamic Tone Mapping: HGiG
+lg-b5,LG B5 OLED (2025),LG,oled,830,14,850,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-b4,LG B4 OLED (2024),LG,oled,640,12,638,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-b3,LG B3 OLED (2023),LG,oled,600,12,638,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-b2,LG B2 OLED (2022),LG,oled,620,12,638,Game Optimizer > Dynamic Tone Mapping: HGiG
+lg-qned90,LG QNED90T Mini-LED,LG,miniled,1150,16,1133,Game Optimizer > Dynamic Tone Mapping: HGiG
+samsung-s95f,Samsung S95F QD-OLED (2025),Samsung,oled,2150,20,2010,Game Mode > Game HDR: Basic (HGiG)
+samsung-s95d,Samsung S95D QD-OLED (2024),Samsung,oled,1400,17,1308,Game Mode > Game HDR: Basic (HGiG)
+samsung-s95c,Samsung S95C QD-OLED (2023),Samsung,oled,1350,17,1308,Game Mode > Game HDR: Basic (HGiG)
+samsung-s95b,Samsung S95B QD-OLED (2022),Samsung,oled,1030,15,982,Game Mode > Game HDR: Basic (HGiG)
+samsung-s90f,Samsung S90F OLED (2025),Samsung,oled,1380,17,1308,Game Mode > Game HDR: Basic (HGiG)
+samsung-s90d,"Samsung S90D QD-OLED (55-77"")",Samsung,oled,1150,16,1133,Game Mode > Game HDR: Basic (HGiG)
+samsung-s90d-woled,"Samsung S90D WOLED (42""/48""/83"")",Samsung,oled,820,14,850,Game Mode > Game HDR: Basic (HGiG)
+samsung-s90c,Samsung S90C QD-OLED (2023),Samsung,oled,1050,15,982,Game Mode > Game HDR: Basic (HGiG)
+samsung-s85d,Samsung S85D OLED (2024),Samsung,oled,660,12,638,Game Mode > Game HDR: Basic (HGiG)
+samsung-qn90f,Samsung QN90F Neo QLED (2025),Samsung,miniled,2100,20,2010,Game Mode > Game HDR: Basic (HGiG)
+samsung-qn90d,Samsung QN90D Neo QLED (2024),Samsung,miniled,1950,20,2010,Game Mode > Game HDR: Basic (HGiG)
+samsung-qn90c,Samsung QN90C Neo QLED (2023),Samsung,miniled,1650,19,1742,Game Mode > Game HDR: Basic (HGiG)
+samsung-qn85d,Samsung QN85D Neo QLED (2024),Samsung,miniled,1200,16,1133,Game Mode > Game HDR: Basic (HGiG)
+samsung-q80d,Samsung Q80D QLED (2024),Samsung,lcd,750,13,737,Game Mode > Game HDR: Basic
+sony-bravia8-ii,Sony BRAVIA 8 II QD-OLED (2025),Sony,oled,1520,18,1509,HDR Tone Mapping: Gradation Preferred
+sony-a95l,Sony A95L QD-OLED (2023/2024),Sony,oled,1150,16,1133,HDR Tone Mapping: Gradation Preferred
+sony-bravia8,Sony BRAVIA 8 OLED (2024),Sony,oled,820,14,850,HDR Tone Mapping: Gradation Preferred
+sony-a80l,Sony A80L OLED (2023),Sony,oled,760,13,737,HDR Tone Mapping: Gradation Preferred
+sony-a90j,Sony A90J OLED (2021),Sony,oled,840,14,850,HDR Tone Mapping: Gradation Preferred
+sony-bravia9,Sony BRAVIA 9 Mini-LED (2024),Sony,miniled,2650,22,2680,HDR Tone Mapping: Gradation Preferred
+sony-bravia7,Sony BRAVIA 7 Mini-LED (2024),Sony,miniled,1650,19,1742,HDR Tone Mapping: Gradation Preferred
+sony-x93l,Sony X93L Mini-LED (2023),Sony,miniled,1450,18,1509,HDR Tone Mapping: Gradation Preferred
+sony-x90l,Sony X90L Full-Array LED (2023),Sony,lcd,880,14,850,HDR Tone Mapping: Gradation Preferred
+tcl-qm8k,TCL QM8K Mini-LED (2025),TCL,miniled,3200,23,3096,Game Master > Dynamic Tone Mapping: Off / HGiG
+tcl-qm851g,TCL QM8 / QM851G Mini-LED (2024),TCL,miniled,3100,23,3096,Game Master > Dynamic Tone Mapping: Off / HGiG
+tcl-qm850g,TCL QM850G Mini-LED (2023),TCL,miniled,2100,20,2010,Game Master > Dynamic Tone Mapping: Off
+tcl-qm7k,TCL QM7K Mini-LED (2025),TCL,miniled,1500,18,1509,Game Master > Dynamic Tone Mapping: Off / HGiG
+tcl-qm751g,TCL QM7 / QM751G Mini-LED (2024),TCL,miniled,1350,17,1308,Game Master > Dynamic Tone Mapping: Off
+tcl-qm6k,TCL QM6K Mini-LED (2025),TCL,miniled,850,14,850,Game Master > Dynamic Tone Mapping: Off
+tcl-q7,TCL Q7 / Q750G QLED (2023),TCL,lcd,950,15,982,Dynamic Tone Mapping: Off
+tcl-c855,TCL C855 Mini-LED (EU/UK 2024),TCL,miniled,2400,21,2321,Game Master > HGiG On
+hisense-u8qg,Hisense U8QG Mini-LED (2025),Hisense,miniled,2900,23,3096,Game Mode > Active Contrast: Off (HGiG)
+hisense-u8n,Hisense U8N Mini-LED (2024),Hisense,miniled,2650,22,2680,Game Mode > Active Contrast: Off (HGiG)
+hisense-u8k,Hisense U8K Mini-LED (2023),Hisense,miniled,1700,19,1742,Game Mode > Active Contrast: Off
+hisense-u7n,Hisense U7N Mini-LED (2024),Hisense,miniled,1150,16,1133,Game Mode > Active Contrast: Off
+hisense-u7k,Hisense U7K Mini-LED (2023),Hisense,miniled,980,15,982,Game Mode > Active Contrast: Off
+hisense-u6n,Hisense U6N Mini-LED (2024),Hisense,miniled,620,12,638,Game Mode > Active Contrast: Off
+panasonic-z95a,Panasonic Z95A OLED (2024),Panasonic,oled,1450,18,1509,Game Mode Extreme > HGiG On
+philips-oled809,Philips OLED809 (2024),Philips,oled,1000,15,982,Game Mode > HGiG On
+asus-pg32ucdm,ASUS ROG Swift OLED PG32UCDM (Peak 1000),ASUS,oled,1000,15,982,OSD > Console HDR / Peak 1000
+asus-pg32ucdm-tb400,ASUS ROG Swift OLED PG32UCDM (TB400),ASUS,oled,460,10,478,OSD > True Black 400 (Low ABL)
+asus-pg32ucdp,ASUS ROG Swift OLED PG32UCDP (WOLED),ASUS,oled,1200,16,1133,OSD > Console HDR
+asus-pg27aqdp,ASUS ROG Swift OLED PG27AQDP (480Hz),ASUS,oled,1100,16,1133,OSD > Console HDR
+aw-aw3225qf,"Alienware AW3225QF 32"" QD-OLED (Peak 1000)",Alienware,oled,1000,15,982,OSD > HDR Peak 1000
+aw-aw3225qf-tb400,Alienware AW3225QF (True Black 400),Alienware,oled,460,10,478,OSD > DisplayHDR True Black 400
+aw-aw2725df,"Alienware AW2725DF 27"" QD-OLED (Peak 1000)",Alienware,oled,1000,15,982,OSD > HDR Peak 1000
+aw-aw3423dwf,"Alienware AW3423DWF 34"" QD-OLED (Peak 1000)",Alienware,oled,990,15,982,OSD > Console Mode + Source Tone Map On
+msi-321urx,"MSI MPG 321URX 32"" QD-OLED (Peak 1000)",MSI,oled,1000,15,982,OSD > Peak 1000 nits
+msi-271qrx,"MSI MPG 271QRX 27"" QD-OLED (Peak 1000)",MSI,oled,1000,15,982,OSD > Peak 1000 nits
+gigabyte-fo32u2p,Gigabyte AORUS FO32U2P QD-OLED (Peak 1000),Gigabyte,oled,1010,15,982,OSD > APL Stabilize: High (Peak 1000)
+samsung-g80sd,"Samsung Odyssey OLED G80SD 32"" (Peak High)",Samsung,oled,1000,15,982,OSD > Peak Brightness: High / Game HDR Basic
+samsung-g60sd,"Samsung Odyssey OLED G60SD 27"" (Peak High)",Samsung,oled,980,15,982,OSD > Peak Brightness: High
+lg-32gs95ue,"LG UltraGear 32GS95UE 32"" WOLED",LG,oled,1150,16,1133,OSD > Peak Brightness: High (Gamer 1)
+lg-27gs95qe,"LG UltraGear 27GS95QE 27"" WOLED",LG,oled,650,12,638,OSD > Peak Brightness: High
+aoc-q27g3xmn,"AOC Q27G3XMN 27"" Mini-LED",AOC,miniled,1200,16,1133,OSD > Local Dimming: Strong / DisplayHDR
+innocn-27m2v,INNOCN 27M2V 4K Mini-LED,INNOCN,miniled,1150,16,1133,OSD > Local Dimming: On / HDR Movie
+steamdeck-oled,Steam Deck OLED (Handheld),Valve,oled,1000,15,982,Built-in calibrated 1000-nit HDR panel
+switch2-handheld,Nintendo Switch 2 Built-in LCD (Handheld),Nintendo,lcd,450,10,478,Handheld LCD (fixed internal profile)

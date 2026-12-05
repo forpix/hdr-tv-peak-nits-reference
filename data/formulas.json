@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-05",
+  "source_site": "https://hdrcalibrator.com/",
+  "platforms": {
+    "gta6": {
+      "url": "https://hdrcalibrator.com/gta-6-hdr-calculator",
+      "title_update_reference": "Rockstar Title Update 930.087.001 (Console Update 01.003.000, Nov 30, 2026); linked-slider compensation behavior originally documented in launch HDTVTest / GamingTech measurements",
+      "compensation_formula": "max_brightness_target = clamp(round_step_50(peak_nits * ((50 / paper_white) ^ 1.94)), 500, 4000)",
+      "room_profiles_1000nit_oled_hgig": {
+        "dark_room_ref": {
+          "max_brightness": "2000-2100",
+          "paper_white": 35,
+          "black_levels": "18-20"
+        },
+        "dim_shadow_safe": {
+          "max_brightness": "1600-1650",
+          "paper_white": 40,
+          "black_levels": 24
+        },
+        "bright_room": {
+          "max_brightness": 1150,
+          "paper_white": 48,
+          "black_levels": 30
+        }
+      }
+    },
+    "ps5": {
+      "url": "https://hdrcalibrator.com/ps5-hdr-calibration-calculator",
+      "method": "Nearest 0-31 PQ click matching measured 10% HDR peak nits under HGiG (Screen 3 = 0 clicks on OLED)"
+    },
+    "switch2": {
+      "url": "https://hdrcalibrator.com/switch-2-hdr-calculator",
+      "firmware_cutoff": "System Update 21.0.0+ (docked HDR10)",
+      "screen_1": "Press Y for numeric readout (10 nits/click); set to measured 10% peak nits under HGiG (or cap at 1000 nits on forced-DTM TVs)",
+      "screen_2_paper_white": "Move slider fully left, then +5 clicks (~200 nits dark room), +6 clicks (~240 nits dim room), or +7 clicks (~280 nits bright room)"
+    },
+    "rtx_hdr": {
+      "url": "https://hdrcalibrator.com/rtx-hdr-calculator",
+      "middle_grey_formula": "middle_grey_nits = target_paper_white * (0.5 ^ target_gamma)",
+      "itu_bt2408_paper_white_targets": {
+        "400_nits": 101,
+        "600_nits": 138,
+        "800_nits": 172,
+        "1000_nits": 203
+      },
+      "nvidia_contrast_gamma_map": {
+        "0": "Gamma 2.0",
+        "+25": "Gamma 2.2",
+        "+50": "Gamma 2.4 / BT.1886"
+      },
+      "recommended_saturation": -25
+    }
+  }
+}
