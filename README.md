@@ -44,7 +44,8 @@ Open JSON/CSV reference dataset of **74 OLED, QD-OLED, Mini-LED TVs, gaming moni
 
 ## Honest Technical Scope & Disambiguation
 
-- **Starting Points, Not a Hardware Colorimeter:** Web tools and static tables cannot read HDMI EDID or measure light output like a physical colorimeter (CalMAN / DisplayCAL). Treat all figures as grounded Game Mode starting points compiled from published 10% HDR window benchmarks (RTINGS / HDTVTest) and official console/game transfer behavior. Unit variance, panel size, firmware updates, and ambient room lighting affect real output.
+- **Starting Points, Not a Hardware Colorimeter:** Web tools and static tables cannot read HDMI EDID or measure light output like a physical colorimeter (CalMAN / DisplayCAL). Treat all figures as grounded Game Mode starting points compiled from published 10% HDR window benchmarks (RTINGS / HDTVTest) and manufacturer HDR specifications where lab tests are unavailable. Unit variance, panel size, firmware updates, and ambient room lighting affect real output.
+- **Handheld PS5 Applicability:** Built-in handheld screens (`steamdeck-oled` and `switch2-handheld`) have `null` / blank `ps5_clicks_hgig` and `ps5_pq_nits_at_click` values because Sony's PS5 Adjust HDR curve applies only to external HDMI displays.
 - **Independent Utility:** Not affiliated with Rockstar Games, Take-Two Interactive, Sony Interactive Entertainment, Nintendo, Microsoft, NVIDIA, or any TV manufacturer.
 - **Disambiguation:** `hdrcalibrator.com` is a gaming/console HDR calibration suite — distinct from `hdrcalculator.com` (photography AEB bracketing), `hdrgamer.com` (static reference blog), and Microsoft's installable Windows HDR Calibration ICC profiler.
 

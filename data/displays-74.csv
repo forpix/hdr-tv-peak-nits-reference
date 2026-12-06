@@ -71,5 +71,5 @@ lg-32gs95ue,"LG UltraGear 32GS95UE 32"" WOLED",LG,oled,1150,16,1133,OSD > Peak B
 lg-27gs95qe,"LG UltraGear 27GS95QE 27"" WOLED",LG,oled,650,12,638,OSD > Peak Brightness: High
 aoc-q27g3xmn,"AOC Q27G3XMN 27"" Mini-LED",AOC,miniled,1200,16,1133,OSD > Local Dimming: Strong / DisplayHDR
 innocn-27m2v,INNOCN 27M2V 4K Mini-LED,INNOCN,miniled,1150,16,1133,OSD > Local Dimming: On / HDR Movie
-steamdeck-oled,Steam Deck OLED (Handheld),Valve,oled,1000,15,982,Built-in calibrated 1000-nit HDR panel
-switch2-handheld,Nintendo Switch 2 Built-in LCD (Handheld),Nintendo,lcd,450,10,478,Handheld LCD (fixed internal profile)
+steamdeck-oled,Steam Deck OLED (Handheld),Valve,oled,1000,,,Built-in calibrated 1000-nit HDR panel
+switch2-handheld,Nintendo Switch 2 Built-in LCD (Handheld),Nintendo,lcd,450,,,Handheld LCD (fixed internal profile)

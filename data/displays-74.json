@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "source_site": "https://hdrcalibrator.com/tv-peak-brightness-database",
   "methodology_note": "10% HDR window peak luminance starting points compiled from published Game Mode benchmark ranges (RTINGS / HDTVTest / manufacturer HDR spec ranges where noted). Individual unit variance, panel size, and firmware updates apply.",
   "count": 74,
@@ -804,8 +804,9 @@
       "panel_type": "oled",
       "peak_nits_10pct_window": 1000,
       "hgig_menu_path": "Built-in calibrated 1000-nit HDR panel",
-      "ps5_clicks_hgig": 15,
-      "ps5_pq_nits_at_click": 982,
+      "ps5_clicks_hgig": null,
+      "ps5_pq_nits_at_click": null,
+      "ps5_applicability_note": "N/A — fixed built-in handheld display (cannot receive direct PS5 HDMI output)",
       "calibrate_url": "https://hdrcalibrator.com/?tv=steamdeck-oled&mode=gta6"
     },
     {
@@ -815,8 +816,9 @@
       "panel_type": "lcd",
       "peak_nits_10pct_window": 450,
       "hgig_menu_path": "Handheld LCD (fixed internal profile)",
-      "ps5_clicks_hgig": 10,
-      "ps5_pq_nits_at_click": 478,
+      "ps5_clicks_hgig": null,
+      "ps5_pq_nits_at_click": null,
+      "ps5_applicability_note": "N/A — fixed built-in handheld display (cannot receive direct PS5 HDMI output)",
       "calibrate_url": "https://hdrcalibrator.com/?tv=switch2-handheld&mode=gta6"
     }
   ]
