@@ -8,19 +8,20 @@ Open JSON/CSV reference dataset of **74 OLED, QD-OLED, Mini-LED TVs, gaming moni
 
 | File | Contents | Interactive Web Companion |
 |---|---|---|
-| [`data/displays-74.json`](data/displays-74.json) | 74 TVs, monitors & handhelds (`peak_nits_10pct_window`, `panel_type`, `hgig_menu_path`, nearest HGiG `ps5_clicks`) | [TV Peak Brightness in Nits (74 Models)](https://hdrcalibrator.com/tv-peak-brightness-database) |
-| [`data/displays-74.csv`](data/displays-74.csv) | Flat CSV export of all 74 displays for spreadsheets & community comparison tables | [TV Peak Brightness in Nits (74 Models)](https://hdrcalibrator.com/tv-peak-brightness-database) |
+| [`data/displays-74.json`](data/displays-74.json) | 74 TVs, monitors & handhelds (`peak_nits_10pct_window`, `panel_type`, `hgig_menu_path`, nearest HGiG `ps5_clicks`) | [TV Peak Brightness in Nits — 74 OLED & Mini-LED Models](https://hdrcalibrator.com/tv-peak-brightness-database) |
+| [`data/displays-74.csv`](data/displays-74.csv) | Flat CSV export of all 74 displays for spreadsheets & community comparison tables | [TV Peak Brightness in Nits — 74 OLED & Mini-LED Models](https://hdrcalibrator.com/tv-peak-brightness-database) |
 | [`data/ps5-pq-clicks.json`](data/ps5-pq-clicks.json) | Complete Sony PS5 / PS5 Pro `0–31` non-linear ST.2084 PQ clicks-to-nits lookup table | [PS5 HDR Settings Calculator](https://hdrcalibrator.com/ps5-hdr-calibration-calculator) |
 | [`data/formulas.json`](data/formulas.json) | Documented starting-point math for GTA 6, PS5, Nintendo Switch 2 (`21.0.0+`), and NVIDIA RTX HDR | [GTA 6 HDR Calculator](https://hdrcalibrator.com/) |
 
 ## Companion Web Calculators (`hdrcalibrator.com`)
 
 - **[GTA 6 HDR Calculator](https://hdrcalibrator.com/)** — Interactive Max Brightness, Paper White & Black Levels calculator with Dark Room Ref, Dim (Shadow Safe), and Bright Room presets + real-time split-screen preview.
-- **[GTA 6 HDR Settings Troubleshooting Guide](https://hdrcalibrator.com/gta-6-hdr-calculator)** — Why default `600 / 50 / 50` looks washed out or crushed, linked Paper White ↔ Max Brightness compensation, per-tier OLED/Mini-LED tables, and PS5 HDMI handshake reset.
+- **[GTA 6 HDR Settings Guide (Patch 1.0.3.0)](https://hdrcalibrator.com/gta-6-hdr-settings)** — Why default `600 / 50 / 50` looks washed out or crushed, linked Paper White ↔ Max Brightness compensation, per-tier OLED/Mini-LED tables, and PS5 HDMI handshake reset.
+- **[GTA 6 HDR Einstellungen Rechner (Deutsch)](https://hdrcalibrator.com/de)** — Kostenloser deutscher GTA 6 HDR Rechner für OLED-, Mini-LED- und Gaming-TVs (Max Brightness, Paper White & Black Levels).
 - **[PS5 / PS5 Pro HDR Settings Calculator](https://hdrcalibrator.com/ps5-hdr-calibration-calculator)** — Exact `0–31` non-linear Adjust HDR clicks-to-nits converter (separating panel-size variants such as LG C4 42"/48" vs. 55"+ and Samsung S90D QD-OLED vs. WOLED).
 - **[Nintendo Switch 2 HDR Settings Calculator](https://hdrcalibrator.com/switch-2-hdr-calculator)** — Updated for System Update `21.0.0+` (Y-button 10-nit readout on Screen 1 and `+5 / +6 / +7` Paper White clicks on Screen 2).
 - **[NVIDIA RTX HDR Settings Calculator](https://hdrcalibrator.com/rtx-hdr-calculator)** — ITU BT.2408 Paper White targets, exact `Middle Grey = PaperWhite × 0.5^Gamma`, Contrast (`0 / +25 / +50`), and neutral `-25` Saturation.
-- **[TV Peak Brightness in Nits Reference](https://hdrcalibrator.com/tv-peak-brightness-database)** — Searchable & filterable 74-model table with HGiG menu paths.
+- **[TV Peak Brightness in Nits Chart (74 OLED & Mini-LED Models)](https://hdrcalibrator.com/tv-peak-brightness-database)** — Searchable & filterable 74-model peak brightness in nits table with HGiG menu paths and PS5 clicks.
 
 ## Sample Displays (from `data/displays-74.json`)
 

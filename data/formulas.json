@@ -1,10 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-12",
   "source_site": "https://hdrcalibrator.com/",
   "platforms": {
     "gta6": {
-      "url": "https://hdrcalibrator.com/gta-6-hdr-calculator",
+      "calculator_url": "https://hdrcalibrator.com/",
+      "url": "https://hdrcalibrator.com/gta-6-hdr-settings",
+      "de_url": "https://hdrcalibrator.com/de",
       "title_update_reference": "Rockstar Title Update 930.087.001 (Console Update 01.003.000, Nov 30, 2026); linked-slider compensation behavior originally documented in launch HDTVTest / GamingTech measurements",
       "compensation_formula": "max_brightness_target = clamp(round_step_50(peak_nits * ((50 / paper_white) ^ 1.94)), 500, 4000)",
       "room_profiles_1000nit_oled_hgig": {
